@@ -3,7 +3,20 @@
 
 Run with: streamlit run app.py
 """
+import os
+import streamlit as st
 
+# Load Streamlit secrets into environment variables
+for key in [
+    "GROQ_API_KEY",
+    "JINA_API_KEY",
+    "LANGSMITH_TRACING",
+    "LANGSMITH_API_KEY",
+    "LANGSMITH_ENDPOINT",
+    "LANGSMITH_PROJECT",
+]:
+    if key in st.secrets:
+        os.environ[key] = str(st.secrets[key])
 import streamlit as st
 
 from hr_assistant.logger import get_logger
