@@ -1,0 +1,18 @@
+2026-12-30 23:47:05,909 | INFO | __main__ | === CLI run started ===
+2026-12-30 23:47:05,909 | INFO | hr_assistant.pipeline | Building HR assistant...
+2026-12-30 23:47:05,909 | INFO | hr_assistant.tracing | LangSmith tracing is OFF. Set LANGSMITH_TRACING=true in .env to enable.
+2026-12-30 23:47:05,910 | INFO | hr_assistant.pipeline | Building a new FAISS index.
+2026-12-30 23:47:05,910 | INFO | hr_assistant.document_loader | Loading document from 'data\hr_policy.txt'
+2026-12-30 23:47:05,918 | INFO | hr_assistant.document_loader | Loaded 1 document(s)
+2026-12-30 23:47:05,919 | INFO | hr_assistant.splitter | Split document(s) into 9 chunk(s)
+2026-12-30 23:47:05,919 | INFO | hr_assistant.vector_store | Embedding 9 chunk(s) and building FAISS index...
+2026-12-30 23:47:05,920 | INFO | hr_assistant.embeddings | Initializing embeddings model 'jina-embeddings-v2-base-en'
+2026-12-30 23:47:06,910 | INFO | faiss.loader | Loading faiss with AVX2 support.
+2026-12-30 23:47:06,911 | INFO | faiss.loader | Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-12-30 23:47:06,911 | INFO | faiss.loader | Loading faiss.
+2026-12-30 23:47:07,577 | INFO | faiss.loader | Successfully loaded faiss.
+2026-12-30 23:47:07,598 | INFO | hr_assistant.vector_store | FAISS index saved at 'faiss_index'
+2026-12-30 23:47:07,598 | INFO | hr_assistant.vector_store | Creating retriever with top_k=3
+2026-12-30 23:47:07,601 | INFO | hr_assistant.llm | Initializing LLM via Portkey
+2026-12-30 23:47:07,601 | INFO | hr_assistant.gateway | Routing LLM calls through Portkey (provider=@hrpolicy)

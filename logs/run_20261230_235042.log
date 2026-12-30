@@ -1,0 +1,26 @@
+2026-12-30 23:50:49,672 | INFO | hr_assistant.pipeline | Building HR assistant...
+2026-12-30 23:50:49,672 | INFO | hr_assistant.tracing | LangSmith tracing is OFF. Set LANGSMITH_TRACING=true in .env to enable.
+2026-12-30 23:50:49,673 | INFO | hr_assistant.pipeline | Existing FAISS index found. Reusing it.
+2026-12-30 23:50:49,673 | INFO | hr_assistant.vector_store | Loading existing FAISS index...
+2026-12-30 23:50:49,673 | INFO | hr_assistant.embeddings | Initializing embeddings model 'jina-embeddings-v2-base-en'
+2026-12-30 23:50:49,678 | INFO | faiss.loader | Loading faiss with AVX2 support.
+2026-12-30 23:50:49,679 | INFO | faiss.loader | Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-12-30 23:50:49,680 | INFO | faiss.loader | Loading faiss.
+2026-12-30 23:50:49,720 | INFO | faiss.loader | Successfully loaded faiss.
+2026-12-30 23:50:49,734 | INFO | hr_assistant.vector_store | Creating retriever with top_k=3
+2026-12-30 23:50:49,737 | INFO | hr_assistant.llm | Initializing LLM via Groq
+2026-12-30 23:50:49,737 | INFO | hr_assistant.gateway | Connecting directly to Groq
+2026-12-30 23:50:49,771 | INFO | hr_assistant.agent | Creating HR agent with 1 tool(s)
+2026-12-30 23:50:49,780 | INFO | hr_assistant.agent | HR agent ready
+2026-12-30 23:50:49,781 | INFO | hr_assistant.pipeline | HR assistant is ready to take questions.
+2026-12-30 23:51:27,517 | INFO | __main__ | New question received through Streamlit
+2026-12-30 23:51:27,519 | INFO | hr_assistant.pipeline | User question: How many paid annual leave days do I get?
+2026-12-30 23:51:27,851 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-30 23:51:28,151 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-30 23:51:28,156 | INFO | hr_assistant.tools | search_hr_policy called with query: How many paid annual leave days do I get?
+2026-12-30 23:51:28,874 | INFO | hr_assistant.tools | Found 3 matching chunk(s)
+2026-12-30 23:51:29,292 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-30 23:51:29,294 | INFO | hr_assistant.pipeline | Final answer: You’re entitled to **20 days of paid annual leave per calendar year** as a full‑time employee. If you need to take leave, just submit a request through the HR portal at least 5 working days in advance.
+2026-12-30 23:51:29,632 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-30 23:51:29,635 | INFO | __main__ | HR assistant response completed
