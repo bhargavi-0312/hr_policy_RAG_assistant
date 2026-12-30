@@ -304,7 +304,7 @@ This project demonstrates practical implementation of:
 
 **Bhargavi Akula**
 
-B.Tech – Computer Science and Engineering (AI)
+B.Tech – Computer Science and Engineering 
 
 GitHub: https://github.com/bhargavi-0312
 
